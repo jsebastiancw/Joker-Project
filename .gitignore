@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+models/mediapipe/*.tflite
+models/mediapipe/*.task
+models/mediapipe/*.part
+data/
+outputs/
+.DS_Store
+Thumbs.db
